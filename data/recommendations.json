@@ -1,73 +1,73 @@
 {
-  "last_update": "2026-11-29T18:52:42.642800+02:00",
-  "last_update_display": "2026-11-29 18:52:42",
+  "last_update": "2026-12-06T21:34:29.553427+02:00",
+  "last_update_display": "2026-12-06 21:34:29",
   "recommendations": [
+    {
+      "asset": "USD",
+      "action": "STRONG_BUY",
+      "confidence": 0.88,
+      "reason": "Зростання геополітичної напруги (дрон у Саудівській Аравії) підвищує попит на долар як безпечний притулок; курс стабільний, а ринки активні.",
+      "timeframe": "1-3 дні",
+      "risk_level": "low",
+      "id": "USD_20261206193429",
+      "generated_at": "2026-12-06T21:34:29.553189+02:00"
+    },
     {
       "asset": "GOLD",
       "action": "STRONG_BUY",
-      "confidence": 0.88,
-      "reason": "Geopolitical risks from Iran‑Saudi tensions and European concerns drive investors to gold as a traditional safe‑haven.",
-      "timeframe": "тиждень",
-      "risk_level": "low",
-      "id": "GOLD_20261129165242",
-      "generated_at": "2026-11-29T18:52:42.642529+02:00"
-    },
-    {
-      "asset": "ETH",
-      "action": "BUY",
-      "confidence": 0.84,
-      "reason": "Bitmine Immersion reports rising earnings and a profitable ETH‑staking model, indicating strong demand for ETH staking services.",
-      "timeframe": "Найближчий час",
-      "risk_level": "medium",
-      "id": "ETH_20261129165242",
-      "generated_at": "2026-11-29T18:52:42.642508+02:00"
-    },
-    {
-      "asset": "USD",
-      "action": "BUY",
-      "confidence": 0.78,
-      "reason": "USD benefits from safe‑haven demand amid rising Middle‑East tensions and active markets, while its exchange rate remains stable.",
+      "confidence": 0.86,
+      "reason": "Зростання ризиків у Близькому Сході та продовження конфлікту в Україні підсилює попит на золото як захисний актив.",
       "timeframe": "1-3 дні",
       "risk_level": "low",
-      "id": "USD_20261129165242",
-      "generated_at": "2026-11-29T18:52:42.642462+02:00"
+      "id": "GOLD_20261206193429",
+      "generated_at": "2026-12-06T21:34:29.553241+02:00"
     },
     {
       "asset": "JPY",
       "action": "BUY",
-      "confidence": 0.75,
-      "reason": "JPY is a classic safe‑haven; heightened geopolitical volatility supports short‑term appreciation against riskier currencies.",
-      "timeframe": "1-3 дні",
+      "confidence": 0.81,
+      "reason": "Японська ієна традиційно зростає під час глобальної нестабільності; поточна низька вартість (0.28 UAH) робить її привабливою для короткострокових позицій.",
+      "timeframe": "тиждень",
       "risk_level": "low",
-      "id": "JPY_20261129165242",
-      "generated_at": "2026-11-29T18:52:42.642538+02:00"
-    },
-    {
-      "asset": "BTC",
-      "action": "BUY",
-      "confidence": 0.72,
-      "reason": "Crypto market remains active and BTC often rallies alongside ETH in bullish cycles; however, regulatory uncertainty tempers confidence.",
-      "timeframe": "1-3 дні",
-      "risk_level": "medium",
-      "id": "BTC_20261129165242",
-      "generated_at": "2026-11-29T18:52:42.642519+02:00"
+      "id": "JPY_20261206193429",
+      "generated_at": "2026-12-06T21:34:29.553228+02:00"
     },
     {
       "asset": "EUR",
+      "action": "AVOID",
+      "confidence": 0.73,
+      "reason": "Політична нестабільність у Європі (зустріч Мелоні та Лепен) створює невизначеність щодо економічної політики, що тисне на євро.",
+      "timeframe": "Найближчий час",
+      "risk_level": "medium",
+      "id": "EUR_20261206193429",
+      "generated_at": "2026-12-06T21:34:29.553219+02:00"
+    },
+    {
+      "asset": "UAH",
       "action": "NEUTRAL",
-      "confidence": 0.68,
-      "reason": "European markets face uncertainty after Italy and Germany voiced concerns over Ukrainian strikes, limiting upside for EUR.",
+      "confidence": 0.7,
+      "reason": "Отримання 1,6 млрд доларів від МВФ підтримує гривню, проте триваючі бойові дії та економічна напруга залишають значний ризик.",
       "timeframe": "тиждень",
       "risk_level": "medium",
-      "id": "EUR_20261129165242",
-      "generated_at": "2026-11-29T18:52:42.642494+02:00"
+      "id": "UAH_20261206193429",
+      "generated_at": "2026-12-06T21:34:29.553252+02:00"
+    },
+    {
+      "asset": "BTC",
+      "action": "AVOID",
+      "confidence": 0.68,
+      "reason": "Висока волатильність криптовалют і посилення регуляторних ризиків у контексті геополітичної нестабільності роблять біткоїн надмірно ризиковим.",
+      "timeframe": "Найближчий час",
+      "risk_level": "high",
+      "id": "BTC_20261206193429",
+      "generated_at": "2026-12-06T21:34:29.553246+02:00"
     }
   ],
   "market_overview": {
-    "overall_sentiment": "НЕГАТИВНИЙ",
-    "positive_news_count": 0,
+    "overall_sentiment": "НЕЙТРАЛЬНИЙ",
+    "positive_news_count": 1,
     "negative_news_count": 1,
-    "total_news_analyzed": 5,
+    "total_news_analyzed": 8,
     "top_currency": "USD",
     "worst_currency": "GOLD",
     "market_status": {
@@ -93,13 +93,13 @@
       },
       "overall": "ACTIVE"
     },
-    "last_economic_update": "2026-11-29T18:52:38.618198+02:00",
-    "analysis_time": "18:52"
+    "last_economic_update": "2026-12-06T21:34:25.712062+02:00",
+    "analysis_time": "21:34"
   },
   "timezone": "Europe/Kiev (UTC+2)",
-  "analysis_id": "analysis_20261129165242",
+  "analysis_id": "analysis_20261206193429",
   "total_recommendations": 6,
-  "news_count": 5,
+  "news_count": 8,
   "language": "uk",
-  "next_analysis": "2026-11-29T20:00:00+02:00"
+  "next_analysis": "2026-12-07T08:00:00+02:00"
 }
