@@ -1,56 +1,56 @@
 {
-  "last_update": "2026-12-15T10:59:49.245685+02:00",
-  "last_update_display": "2026-12-15 10:59:49",
+  "last_update": "2026-12-15T16:53:29.900366+02:00",
+  "last_update_display": "2026-12-15 16:53:29",
   "recommendations": [
     {
-      "asset": "USD",
+      "asset": "GOLD",
       "action": "STRONG_BUY",
       "confidence": 0.88,
-      "reason": "The USD is the primary safe‑haven currency amid escalating geopolitical uncertainty after Putin's G20 statements and the upcoming Christmas ceasefire, supporting demand for dollar assets.",
-      "timeframe": "1-3 дні",
-      "risk_level": "low",
-      "id": "USD_20261215085949",
-      "generated_at": "2026-12-15T10:59:49.245464+02:00"
-    },
-    {
-      "asset": "GOLD",
-      "action": "BUY",
-      "confidence": 0.82,
-      "reason": "Gold traditionally gains as investors seek safety during political tension and market weakness, reinforced by the recent drop in European equities.",
+      "reason": "Золото традиційно зростає під час політичних криз; активний ринок і підвищений попит на безпечні активи після обміну полоненими підсилюють його привабливість.",
       "timeframe": "тиждень",
       "risk_level": "low",
-      "id": "GOLD_20261215085949",
-      "generated_at": "2026-12-15T10:59:49.245520+02:00"
+      "id": "GOLD_20261215145329",
+      "generated_at": "2026-12-15T16:53:29.900142+02:00"
     },
     {
       "asset": "EUR",
       "action": "BUY",
-      "confidence": 0.78,
-      "reason": "European shares are under pressure, but the euro benefits from relatively stable economic data and a modest risk‑off bias that keeps it attractive against the dollar.",
-      "timeframe": "тиждень",
-      "risk_level": "medium",
-      "id": "EUR_20261215085949",
-      "generated_at": "2026-12-15T10:59:49.245494+02:00"
+      "confidence": 0.82,
+      "reason": "Євро зміцнюється на фоні стабільності єврозони, а курс 48.67 UAH виглядає привабливим порівняно з USD, що підтримує попит на валюту в умовах геополітичної нестабільності.",
+      "timeframe": "1-3 дні",
+      "risk_level": "low",
+      "id": "EUR_20261215145329",
+      "generated_at": "2026-12-15T16:53:29.900077+02:00"
     },
     {
       "asset": "GBP",
-      "action": "AVOID",
+      "action": "BUY",
+      "confidence": 0.78,
+      "reason": "Фунт стерлінг демонструє відносну стабільність (58.16 UAH) і традиційно використовується як захисний актив під час конфліктів, що робить його привабливим у поточному середовищі.",
+      "timeframe": "1-3 дні",
+      "risk_level": "low",
+      "id": "GBP_20261215145329",
+      "generated_at": "2026-12-15T16:53:29.900121+02:00"
+    },
+    {
+      "asset": "USD",
+      "action": "NEUTRAL",
       "confidence": 0.71,
-      "reason": "The British pound faces uncertainty due to potential spill‑over effects from the G20 political turmoil and weaker banking sector sentiment in Europe.",
-      "timeframe": "Найближчий час",
-      "risk_level": "high",
-      "id": "GBP_20261215085949",
-      "generated_at": "2026-12-15T10:59:49.245504+02:00"
+      "reason": "Долар торгується на рівні 45.33 UAH, але зростаюча невизначеність у США та відсутність нових даних про економіку знижує короткостроковий імпульс.",
+      "timeframe": "тиждень",
+      "risk_level": "medium",
+      "id": "USD_20261215145329",
+      "generated_at": "2026-12-15T16:53:29.900108+02:00"
     },
     {
       "asset": "BTC",
       "action": "AVOID",
-      "confidence": 0.65,
-      "reason": "Cryptocurrencies remain highly volatile and lack clear directional catalysts; geopolitical risks and tightening regulatory scrutiny increase downside potential.",
-      "timeframe": "Найближчий час",
+      "confidence": 0.68,
+      "reason": "Криптовалюти стикаються з підвищеним регуляторним ризиком у Європі та США, а геополітична напруга підвищує волатильність, що не відповідає консервативному підходу.",
+      "timeframe": "тиждень",
       "risk_level": "high",
-      "id": "BTC_20261215085949",
-      "generated_at": "2026-12-15T10:59:49.245512+02:00"
+      "id": "BTC_20261215145329",
+      "generated_at": "2026-12-15T16:53:29.900132+02:00"
     }
   ],
   "market_overview": {
@@ -74,8 +74,8 @@
         "next_change": "17:30"
       },
       "us_stocks": {
-        "status": "CLOSED",
-        "next_change": "16:30"
+        "status": "OPEN",
+        "next_change": "23:00"
       },
       "ukrainian_stocks": {
         "status": "OPEN",
@@ -83,13 +83,13 @@
       },
       "overall": "ACTIVE"
     },
-    "last_economic_update": "2026-12-15T10:59:46.777655+02:00",
-    "analysis_time": "10:59"
+    "last_economic_update": "2026-12-15T16:53:26.874937+02:00",
+    "analysis_time": "16:53"
   },
   "timezone": "Europe/Kiev (UTC+2)",
-  "analysis_id": "analysis_20261215085949",
+  "analysis_id": "analysis_20261215145329",
   "total_recommendations": 5,
   "news_count": 5,
   "language": "uk",
-  "next_analysis": "2026-12-15T12:00:00+02:00"
+  "next_analysis": "2026-12-15T20:00:00+02:00"
 }
