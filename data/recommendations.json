@@ -1,73 +1,63 @@
 {
-  "last_update": "2026-12-15T06:53:56.958958+02:00",
-  "last_update_display": "2026-12-15 06:53:56",
+  "last_update": "2026-12-15T10:59:49.245685+02:00",
+  "last_update_display": "2026-12-15 10:59:49",
   "recommendations": [
     {
-      "asset": "GOLD",
+      "asset": "USD",
       "action": "STRONG_BUY",
       "confidence": 0.88,
-      "reason": "Gold is gaining as investors seek protection against oil market volatility and potential escalation of G20 diplomatic friction.",
-      "timeframe": "тиждень",
+      "reason": "The USD is the primary safe‑haven currency amid escalating geopolitical uncertainty after Putin's G20 statements and the upcoming Christmas ceasefire, supporting demand for dollar assets.",
+      "timeframe": "1-3 дні",
       "risk_level": "low",
-      "id": "GOLD_20261215045356",
-      "generated_at": "2026-12-15T06:53:56.958832+02:00"
+      "id": "USD_20261215085949",
+      "generated_at": "2026-12-15T10:59:49.245464+02:00"
     },
     {
-      "asset": "USD",
+      "asset": "GOLD",
       "action": "BUY",
       "confidence": 0.82,
-      "reason": "US dollar remains the primary safe‑haven amid oil surplus worries and political uncertainty, supported by stable exchange rate of 45.34 UAH.",
-      "timeframe": "1-3 дні",
-      "risk_level": "low",
-      "id": "USD_20261215045356",
-      "generated_at": "2026-12-15T06:53:56.958793+02:00"
-    },
-    {
-      "asset": "JPY",
-      "action": "BUY",
-      "confidence": 0.78,
-      "reason": "Japanese yen benefits from safe‑haven demand as oil prices slip and geopolitical tensions rise, with rate at 0.28 per UAH.",
-      "timeframe": "1-3 дні",
-      "risk_level": "low",
-      "id": "JPY_20261215045356",
-      "generated_at": "2026-12-15T06:53:56.958828+02:00"
-    },
-    {
-      "asset": "GBP",
-      "action": "NEUTRAL",
-      "confidence": 0.7,
-      "reason": "Pound is balanced between UK’s resilient services sector and global risk aversion; no clear directional catalyst.",
+      "reason": "Gold traditionally gains as investors seek safety during political tension and market weakness, reinforced by the recent drop in European equities.",
       "timeframe": "тиждень",
-      "risk_level": "medium",
-      "id": "GBP_20261215045356",
-      "generated_at": "2026-12-15T06:53:56.958822+02:00"
+      "risk_level": "low",
+      "id": "GOLD_20261215085949",
+      "generated_at": "2026-12-15T10:59:49.245520+02:00"
     },
     {
       "asset": "EUR",
-      "action": "NEUTRAL",
-      "confidence": 0.68,
-      "reason": "Euro shows limited upside; while USD strength pressures it, the eurozone’s moderate inflation keeps it stable.",
+      "action": "BUY",
+      "confidence": 0.78,
+      "reason": "European shares are under pressure, but the euro benefits from relatively stable economic data and a modest risk‑off bias that keeps it attractive against the dollar.",
       "timeframe": "тиждень",
       "risk_level": "medium",
-      "id": "EUR_20261215045356",
-      "generated_at": "2026-12-15T06:53:56.958815+02:00"
+      "id": "EUR_20261215085949",
+      "generated_at": "2026-12-15T10:59:49.245494+02:00"
+    },
+    {
+      "asset": "GBP",
+      "action": "AVOID",
+      "confidence": 0.71,
+      "reason": "The British pound faces uncertainty due to potential spill‑over effects from the G20 political turmoil and weaker banking sector sentiment in Europe.",
+      "timeframe": "Найближчий час",
+      "risk_level": "high",
+      "id": "GBP_20261215085949",
+      "generated_at": "2026-12-15T10:59:49.245504+02:00"
     },
     {
       "asset": "BTC",
       "action": "AVOID",
       "confidence": 0.65,
-      "reason": "Cryptocurrencies remain volatile with no supportive macro data; insider selling at Wsfs signals heightened risk.",
+      "reason": "Cryptocurrencies remain highly volatile and lack clear directional catalysts; geopolitical risks and tightening regulatory scrutiny increase downside potential.",
       "timeframe": "Найближчий час",
       "risk_level": "high",
-      "id": "BTC_20261215045356",
-      "generated_at": "2026-12-15T06:53:56.958837+02:00"
+      "id": "BTC_20261215085949",
+      "generated_at": "2026-12-15T10:59:49.245512+02:00"
     }
   ],
   "market_overview": {
     "overall_sentiment": "НЕЙТРАЛЬНИЙ",
     "positive_news_count": 0,
     "negative_news_count": 0,
-    "total_news_analyzed": 7,
+    "total_news_analyzed": 5,
     "top_currency": "USD",
     "worst_currency": "GOLD",
     "market_status": {
@@ -80,26 +70,26 @@
         "next_change": "Немає"
       },
       "european_stocks": {
-        "status": "CLOSED",
-        "next_change": "09:00"
+        "status": "OPEN",
+        "next_change": "17:30"
       },
       "us_stocks": {
         "status": "CLOSED",
         "next_change": "16:30"
       },
       "ukrainian_stocks": {
-        "status": "CLOSED",
-        "next_change": "10:00"
+        "status": "OPEN",
+        "next_change": "18:00"
       },
       "overall": "ACTIVE"
     },
-    "last_economic_update": "2026-12-15T06:53:53.452641+02:00",
-    "analysis_time": "06:53"
+    "last_economic_update": "2026-12-15T10:59:46.777655+02:00",
+    "analysis_time": "10:59"
   },
   "timezone": "Europe/Kiev (UTC+2)",
-  "analysis_id": "analysis_20261215045356",
-  "total_recommendations": 6,
-  "news_count": 7,
+  "analysis_id": "analysis_20261215085949",
+  "total_recommendations": 5,
+  "news_count": 5,
   "language": "uk",
-  "next_analysis": "2026-12-15T08:00:00+02:00"
+  "next_analysis": "2026-12-15T12:00:00+02:00"
 }
