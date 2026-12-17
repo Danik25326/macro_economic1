@@ -1,63 +1,73 @@
 {
-  "last_update": "2026-12-17T19:22:51.031106+02:00",
-  "last_update_display": "2026-12-17 19:22:51",
+  "last_update": "2026-12-17T22:11:38.927690+02:00",
+  "last_update_display": "2026-12-17 22:11:38",
   "recommendations": [
     {
       "asset": "GOLD",
       "action": "STRONG_BUY",
       "confidence": 0.88,
-      "reason": "Escalating Ukraine‑related security concerns increase safe‑haven demand, and gold typically benefits from such risk‑off sentiment.",
+      "reason": "Новини про запуск роїв дронів в Україні підвищують ризик ескалації конфлікту, що стимулює інвесторів шукати безпечне сховище у золоті.",
       "timeframe": "тиждень",
-      "risk_level": "medium",
-      "id": "GOLD_20261217172251",
-      "generated_at": "2026-12-17T19:22:51.030871+02:00"
+      "risk_level": "low",
+      "id": "GOLD_20261217201138",
+      "generated_at": "2026-12-17T22:11:38.927447+02:00"
     },
     {
       "asset": "USD",
       "action": "BUY",
       "confidence": 0.82,
-      "reason": "Innovative Solutions' earnings beat and Scout Motors' US plant signal strong corporate activity, supporting dollar demand.",
+      "reason": "Зростаюча геополітична напруга в Україні та США підвищує попит на долар як безпечний актив, а активний ринок підтримує його стабільність.",
       "timeframe": "1-3 дні",
       "risk_level": "low",
-      "id": "USD_20261217172251",
-      "generated_at": "2026-12-17T19:22:51.030831+02:00"
+      "id": "USD_20261217201138",
+      "generated_at": "2026-12-17T22:11:38.927382+02:00"
     },
     {
       "asset": "JPY",
       "action": "BUY",
-      "confidence": 0.8,
-      "reason": "Geopolitical uncertainty in Eastern Europe pushes investors toward traditional safe‑haven currencies like the yen.",
-      "timeframe": "1-3 дні",
+      "confidence": 0.77,
+      "reason": "Йєн традиційно служить притулком під час геополітичних ризиків; поточна напруга підсилює його привабливість як захисного активу.",
+      "timeframe": "тиждень",
       "risk_level": "low",
-      "id": "JPY_20261217172251",
-      "generated_at": "2026-12-17T19:22:51.030881+02:00"
+      "id": "JPY_20261217201138",
+      "generated_at": "2026-12-17T22:11:38.927436+02:00"
+    },
+    {
+      "asset": "GBP",
+      "action": "AVOID",
+      "confidence": 0.71,
+      "reason": "Невизначеність щодо політичних взаємин між Україною та США може негативно вплинути на фунт, а ринкові очікування щодо монетарної політики Банку Англії залишаються нестабільними.",
+      "timeframe": "1-3 дні",
+      "risk_level": "high",
+      "id": "GBP_20261217201138",
+      "generated_at": "2026-12-17T22:11:38.927426+02:00"
+    },
+    {
+      "asset": "EUR",
+      "action": "NEUTRAL",
+      "confidence": 0.68,
+      "reason": "Євро стикається з помірною інфляційною тиском у ЄС, а відсутність суттєвих новин не створює чіткої переваги для короткострокових інвестицій.",
+      "timeframe": "тиждень",
+      "risk_level": "medium",
+      "id": "EUR_20261217201138",
+      "generated_at": "2026-12-17T22:11:38.927413+02:00"
     },
     {
       "asset": "BTC",
       "action": "AVOID",
-      "confidence": 0.7,
-      "reason": "Crypto markets remain volatile and lack supportive macro news; risk outweighs potential upside in current environment.",
-      "timeframe": "Найближчий час",
+      "confidence": 0.65,
+      "reason": "Криптовалюти залишаються надзвичайно волатильними, а відсутність позитивних регуляторних новин підвищує короткостроковий ризик.",
+      "timeframe": "1-3 дні",
       "risk_level": "high",
-      "id": "BTC_20261217172251",
-      "generated_at": "2026-12-17T19:22:51.030891+02:00"
-    },
-    {
-      "asset": "UAH",
-      "action": "AVOID",
-      "confidence": 0.68,
-      "reason": "Ongoing conflict and political friction with the US could weaken the hryvnia and limit foreign investment.",
-      "timeframe": "Найближчий час",
-      "risk_level": "high",
-      "id": "UAH_20261217172251",
-      "generated_at": "2026-12-17T19:22:51.030898+02:00"
+      "id": "BTC_20261217201138",
+      "generated_at": "2026-12-17T22:11:38.927462+02:00"
     }
   ],
   "market_overview": {
     "overall_sentiment": "ПОЗИТИВНИЙ",
     "positive_news_count": 1,
     "negative_news_count": 0,
-    "total_news_analyzed": 7,
+    "total_news_analyzed": 6,
     "top_currency": "UAH",
     "worst_currency": "GOLD",
     "market_status": {
@@ -83,13 +93,13 @@
       },
       "overall": "ACTIVE"
     },
-    "last_economic_update": "2026-12-17T19:22:47.769752+02:00",
-    "analysis_time": "19:22"
+    "last_economic_update": "2026-12-17T22:11:35.718626+02:00",
+    "analysis_time": "22:11"
   },
   "timezone": "Europe/Kiev (UTC+2)",
-  "analysis_id": "analysis_20261217172251",
-  "total_recommendations": 5,
-  "news_count": 7,
+  "analysis_id": "analysis_20261217201138",
+  "total_recommendations": 6,
+  "news_count": 6,
   "language": "uk",
-  "next_analysis": "2026-12-17T20:00:00+02:00"
+  "next_analysis": "2026-12-18T08:00:00+02:00"
 }
