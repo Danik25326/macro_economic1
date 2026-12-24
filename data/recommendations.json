@@ -1,63 +1,63 @@
 {
-  "last_update": "2026-12-18T16:51:51.982196+02:00",
-  "last_update_display": "2026-12-18 16:51:51",
+  "last_update": "2026-12-24T17:36:43.374412+02:00",
+  "last_update_display": "2026-12-24 17:36:43",
   "recommendations": [
     {
       "asset": "GOLD",
       "action": "STRONG_BUY",
       "confidence": 0.88,
-      "reason": "Geopolitical uncertainty and US net migration decline increase demand for safe‑haven gold; price momentum remains upward.",
+      "reason": "Зростання цін на безпечні активи, включаючи золото, підкріплюється новинами про продовження війни та можливе продовження різдвяного перемир'я, що підвищує попит на золото як хедж.",
       "timeframe": "тиждень",
       "risk_level": "low",
-      "id": "GOLD_20261218145151",
-      "generated_at": "2026-12-18T16:51:51.982024+02:00"
-    },
-    {
-      "asset": "EUR",
-      "action": "BUY",
-      "confidence": 0.82,
-      "reason": "EUR/USD at 48.46 UAH, higher than USD, and Eurozone inflation easing supports stability; US demographic outflow weakens USD.",
-      "timeframe": "1-3 дні",
-      "risk_level": "low",
-      "id": "EUR_20261218145151",
-      "generated_at": "2026-12-18T16:51:51.981994+02:00"
-    },
-    {
-      "asset": "CHF",
-      "action": "BUY",
-      "confidence": 0.8,
-      "reason": "Swiss franc traditionally benefits from risk‑off sentiment; with markets active and USD pressure, CHF likely to appreciate modestly.",
-      "timeframe": "Найближчий час",
-      "risk_level": "low",
-      "id": "CHF_20261218145151",
-      "generated_at": "2026-12-18T16:51:51.982034+02:00"
+      "id": "GOLD_20261224153643",
+      "generated_at": "2026-12-24T17:36:43.374164+02:00"
     },
     {
       "asset": "USD",
-      "action": "AVOID",
-      "confidence": 0.75,
-      "reason": "US net migration at historic low reduces labor force growth, weakening long‑term USD outlook; current rate 45.22 UAH suggests further depreciation.",
+      "action": "BUY",
+      "confidence": 0.82,
+      "reason": "Долар зміцнився до 44.96 UAH, підтримується високою ліквідністю та попитом на безпечні активи під час військових напружень, що підтверджується активними ринками.",
       "timeframe": "Найближчий час",
+      "risk_level": "low",
+      "id": "USD_20261224153643",
+      "generated_at": "2026-12-24T17:36:43.374109+02:00"
+    },
+    {
+      "asset": "JPY",
+      "action": "BUY",
+      "confidence": 0.78,
+      "reason": "Японська єна (0.28 UAH) традиційно зростає в ролі захисного активу під час геополітичних ризиків; поточна нестабільність у регіоні підвищує її привабливість.",
+      "timeframe": "тиждень",
+      "risk_level": "low",
+      "id": "JPY_20261224153643",
+      "generated_at": "2026-12-24T17:36:43.374156+02:00"
+    },
+    {
+      "asset": "EUR",
+      "action": "AVOID",
+      "confidence": 0.74,
+      "reason": "Євро торгується на рівні 48.03 UAH, а очікування подальшого посилення санкцій проти Росії можуть тиснути на єврозону, знижуючи привабливість EUR у короткостроковій перспективі.",
+      "timeframe": "1-3 дні",
       "risk_level": "medium",
-      "id": "USD_20261218145151",
-      "generated_at": "2026-12-18T16:51:51.982049+02:00"
+      "id": "EUR_20261224153643",
+      "generated_at": "2026-12-24T17:36:43.374144+02:00"
     },
     {
       "asset": "BTC",
-      "action": "AVOID",
-      "confidence": 0.7,
-      "reason": "Cryptocurrency volatility remains high and no supportive macro data; risk‑off environment discourages speculative assets.",
+      "action": "NEUTRAL",
+      "confidence": 0.66,
+      "reason": "Криптовалюти залишаються волатильними; хоча інтерес до альтернативних активів зростає, відсутність чіткої регуляції та можливі обмеження в ЄС підвищують ризики.",
       "timeframe": "1-3 дні",
       "risk_level": "high",
-      "id": "BTC_20261218145151",
-      "generated_at": "2026-12-18T16:51:51.982042+02:00"
+      "id": "BTC_20261224153643",
+      "generated_at": "2026-12-24T17:36:43.374172+02:00"
     }
   ],
   "market_overview": {
-    "overall_sentiment": "ПОЗИТИВНИЙ",
-    "positive_news_count": 1,
+    "overall_sentiment": "НЕЙТРАЛЬНИЙ",
+    "positive_news_count": 0,
     "negative_news_count": 0,
-    "total_news_analyzed": 7,
+    "total_news_analyzed": 6,
     "top_currency": "USD",
     "worst_currency": "GOLD",
     "market_status": {
@@ -70,8 +70,8 @@
         "next_change": "Немає"
       },
       "european_stocks": {
-        "status": "OPEN",
-        "next_change": "17:30"
+        "status": "CLOSED",
+        "next_change": "09:00"
       },
       "us_stocks": {
         "status": "OPEN",
@@ -83,13 +83,13 @@
       },
       "overall": "ACTIVE"
     },
-    "last_economic_update": "2026-12-18T16:51:48.300467+02:00",
-    "analysis_time": "16:51"
+    "last_economic_update": "2026-12-24T17:36:40.961094+02:00",
+    "analysis_time": "17:36"
   },
   "timezone": "Europe/Kiev (UTC+2)",
-  "analysis_id": "analysis_20261218145151",
+  "analysis_id": "analysis_20261224153643",
   "total_recommendations": 5,
-  "news_count": 7,
+  "news_count": 6,
   "language": "uk",
-  "next_analysis": "2026-12-18T20:00:00+02:00"
+  "next_analysis": "2026-12-24T20:00:00+02:00"
 }
