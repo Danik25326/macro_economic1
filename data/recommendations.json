@@ -1,75 +1,75 @@
 {
-  "last_update": "2026-12-25T01:53:04.273766+02:00",
-  "last_update_display": "2026-12-25 01:53:04",
+  "last_update": "2026-12-29T18:23:51.019086+02:00",
+  "last_update_display": "2026-12-29 18:23:51",
   "recommendations": [
     {
-      "asset": "CHF",
+      "asset": "JPY",
       "action": "STRONG_BUY",
       "confidence": 0.91,
-      "reason": "Swiss franc is classic safe‑haven; heightened geopolitical risk and sanctions‑related supply shocks increase demand for CHF.",
+      "reason": "JPY 0.28 per UAH is a traditional hedge; equity downturns increase demand for low‑yielding currencies.",
       "timeframe": "Найближчий час",
       "risk_level": "low",
-      "id": "CHF_20261224235304",
-      "generated_at": "2026-12-25T01:53:04.273594+02:00"
+      "id": "JPY_20261229162351",
+      "generated_at": "2026-12-29T18:23:51.018811+02:00"
     },
     {
       "asset": "USD",
       "action": "BUY",
       "confidence": 0.88,
-      "reason": "US dollar benefits from safe‑haven demand amid sanctions‑evasion concerns in Europe and weaker Ukrainian export data, supporting its strength against regional currencies.",
+      "reason": "USD remains the primary safe‑haven amid equity volatility; stable 45.10 UAH rate supports modest upside.",
       "timeframe": "1-3 дні",
       "risk_level": "low",
-      "id": "USD_20261224235304",
-      "generated_at": "2026-12-25T01:53:04.273565+02:00"
+      "id": "USD_20261229162351",
+      "generated_at": "2026-12-29T18:23:51.018747+02:00"
     },
     {
       "asset": "GOLD",
       "action": "BUY",
       "confidence": 0.84,
-      "reason": "Gold demand rises as investors seek protection from energy market volatility highlighted by Morocco‑Russia fuel route and war uncertainty; Western Gold’s fundraising signals sector confidence.",
+      "reason": "Gold benefits from equity uncertainty and safe‑haven flows after Brookfield and Stubhub lows; price likely to rise modestly.",
+      "timeframe": "тиждень",
+      "risk_level": "low",
+      "id": "GOLD_20261229162351",
+      "generated_at": "2026-12-29T18:23:51.018824+02:00"
+    },
+    {
+      "asset": "EUR",
+      "action": "NEUTRAL",
+      "confidence": 0.73,
+      "reason": "EUR at 48.15 UAH shows limited movement; without clear macro data, a wait‑and‑see stance is prudent.",
       "timeframe": "тиждень",
       "risk_level": "medium",
-      "id": "GOLD_20261224235304",
-      "generated_at": "2026-12-25T01:53:04.273603+02:00"
-    },
-    {
-      "asset": "JPY",
-      "action": "BUY",
-      "confidence": 0.8,
-      "reason": "JPY gains as a safe‑haven amid escalating war‑related risks and European energy supply concerns, supporting modest upside against UAH.",
-      "timeframe": "1-3 дні",
-      "risk_level": "low",
-      "id": "JPY_20261224235304",
-      "generated_at": "2026-12-25T01:53:04.273609+02:00"
-    },
-    {
-      "asset": "UAH",
-      "action": "AVOID",
-      "confidence": 0.7,
-      "reason": "Ukrainian hryvnia pressured by 40% drop in grain export volumes, reducing foreign‑currency inflows and adding fiscal strain.",
-      "timeframe": "Найближчий час",
-      "risk_level": "high",
-      "id": "UAH_20261224235304",
-      "generated_at": "2026-12-25T01:53:04.273621+02:00"
+      "id": "EUR_20261229162351",
+      "generated_at": "2026-12-29T18:23:51.018781+02:00"
     },
     {
       "asset": "BTC",
       "action": "AVOID",
-      "confidence": 0.68,
-      "reason": "Cryptocurrencies remain volatile with no clear macro support; heightened sanctions risk and uncertain regulatory environment increase downside potential.",
-      "timeframe": "Найближчий час",
+      "confidence": 0.66,
+      "reason": "Cryptocurrencies lack supporting news and exhibit high volatility; risk outweighs potential short‑term gains.",
+      "timeframe": "1-3 дні",
       "risk_level": "high",
-      "id": "BTC_20261224235304",
-      "generated_at": "2026-12-25T01:53:04.273615+02:00"
+      "id": "BTC_20261229162351",
+      "generated_at": "2026-12-29T18:23:51.018834+02:00"
+    },
+    {
+      "asset": "ETH",
+      "action": "AVOID",
+      "confidence": 0.65,
+      "reason": "Similar to BTC, ETH faces uncertainty and no positive catalyst; conservative investors should stay out for now.",
+      "timeframe": "1-3 дні",
+      "risk_level": "high",
+      "id": "ETH_20261229162351",
+      "generated_at": "2026-12-29T18:23:51.018844+02:00"
     }
   ],
   "market_overview": {
-    "overall_sentiment": "НЕГАТИВНИЙ",
-    "positive_news_count": 0,
-    "negative_news_count": 1,
+    "overall_sentiment": "ПОЗИТИВНИЙ",
+    "positive_news_count": 1,
+    "negative_news_count": 0,
     "total_news_analyzed": 5,
     "top_currency": "USD",
-    "worst_currency": "EUR",
+    "worst_currency": "GOLD",
     "market_status": {
       "forex": {
         "status": "OPEN",
@@ -84,8 +84,8 @@
         "next_change": "09:00"
       },
       "us_stocks": {
-        "status": "CLOSED",
-        "next_change": "16:30"
+        "status": "OPEN",
+        "next_change": "23:00"
       },
       "ukrainian_stocks": {
         "status": "CLOSED",
@@ -93,13 +93,13 @@
       },
       "overall": "ACTIVE"
     },
-    "last_economic_update": "2026-12-25T01:53:02.075169+02:00",
-    "analysis_time": "01:53"
+    "last_economic_update": "2026-12-29T18:23:48.029025+02:00",
+    "analysis_time": "18:23"
   },
   "timezone": "Europe/Kiev (UTC+2)",
-  "analysis_id": "analysis_20261224235304",
+  "analysis_id": "analysis_20261229162351",
   "total_recommendations": 6,
   "news_count": 5,
   "language": "uk",
-  "next_analysis": "2026-12-25T08:00:00+02:00"
+  "next_analysis": "2026-12-29T20:00:00+02:00"
 }
