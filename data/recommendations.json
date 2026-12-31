@@ -1,75 +1,75 @@
 {
-  "last_update": "2026-12-30T20:47:32.732487+02:00",
-  "last_update_display": "2026-12-30 20:47:32",
+  "last_update": "2026-12-31T23:39:48.220759+02:00",
+  "last_update_display": "2026-12-31 23:39:48",
   "recommendations": [
     {
-      "asset": "USD",
+      "asset": "UAH",
       "action": "STRONG_BUY",
-      "confidence": 0.86,
-      "reason": "Amid heightened geopolitical risk in Ukraine, the US dollar is the primary safe‑haven, reflected by its strong position at 45.23 UAH and continued demand for liquidity.",
+      "confidence": 0.85,
+      "reason": "Нові митні та податкові закони можуть підвищити внутрішню довіру до гривні, а активний ринок підтримує її.",
+      "timeframe": "тиждень",
+      "risk_level": "low",
+      "id": "UAH_20261231213948",
+      "generated_at": "2026-12-31T23:39:48.220598+02:00"
+    },
+    {
+      "asset": "USD",
+      "action": "BUY",
+      "confidence": 0.82,
+      "reason": "Слабкість канадських акцій та підвищений попит на безпечні активи під час енергетичної нестабільності в Україні підтримують долар.",
       "timeframe": "Найближчий час",
       "risk_level": "low",
-      "id": "USD_20261230184732",
-      "generated_at": "2026-12-30T20:47:32.732252+02:00"
+      "id": "USD_20261231213948",
+      "generated_at": "2026-12-31T23:39:48.220541+02:00"
     },
     {
       "asset": "GOLD",
-      "action": "STRONG_BUY",
-      "confidence": 0.84,
-      "reason": "Geopolitical tension and equity market softness (e.g., Omnicell, Global Net Lease) boost demand for gold as a safe‑haven, supporting price appreciation.",
-      "timeframe": "тиждень",
-      "risk_level": "low",
-      "id": "GOLD_20261230184732",
-      "generated_at": "2026-12-30T20:47:32.732287+02:00"
-    },
-    {
-      "asset": "EUR",
       "action": "BUY",
-      "confidence": 0.78,
-      "reason": "European medtech valuation analysis shows earnings upside in the eurozone, supporting the currency; the euro remains stable at 47.98 UAH with no major policy shifts.",
-      "timeframe": "1-3 дні",
-      "risk_level": "low",
-      "id": "EUR_20261230184732",
-      "generated_at": "2026-12-30T20:47:32.732221+02:00"
+      "confidence": 0.8,
+      "reason": "Очікувані відключення електроенергії та нестабільність валют підвищують попит на золото як захист від інфляції.",
+      "timeframe": "тиждень",
+      "risk_level": "medium",
+      "id": "GOLD_20261231213948",
+      "generated_at": "2026-12-31T23:39:48.220579+02:00"
     },
     {
       "asset": "JPY",
       "action": "BUY",
-      "confidence": 0.73,
-      "reason": "The Japanese yen benefits from risk‑off flows triggered by the Ukraine conflict; its low rate (0.28 per UAH) makes it attractive for short‑term hedging.",
+      "confidence": 0.78,
+      "reason": "Геополітична напруга після звільнення Залужного та прогнозованих відключень підвищує привабливість ієни як захисного активу.",
       "timeframe": "1-3 дні",
-      "risk_level": "medium",
-      "id": "JPY_20261230184732",
-      "generated_at": "2026-12-30T20:47:32.732277+02:00"
+      "risk_level": "low",
+      "id": "JPY_20261231213948",
+      "generated_at": "2026-12-31T23:39:48.220570+02:00"
     },
     {
-      "asset": "UAH",
-      "action": "AVOID",
-      "confidence": 0.71,
-      "reason": "Ongoing missile attacks on Ukraine increase fiscal pressure and currency volatility; recent news indicates further uncertainty for the hryvnia.",
-      "timeframe": "тиждень",
-      "risk_level": "high",
-      "id": "UAH_20261230184732",
-      "generated_at": "2026-12-30T20:47:32.732265+02:00"
+      "asset": "EUR",
+      "action": "NEUTRAL",
+      "confidence": 0.7,
+      "reason": "Курс є стабільним, але відсутність позитивних драйверів та ризики в Європі утримують його на рівні.",
+      "timeframe": "Найближчий час",
+      "risk_level": "medium",
+      "id": "EUR_20261231213948",
+      "generated_at": "2026-12-31T23:39:48.220586+02:00"
     },
     {
       "asset": "BTC",
-      "action": "AVOID",
-      "confidence": 0.68,
-      "reason": "Crypto markets remain volatile and lack direct correlation with the current macro drivers; risk‑off sentiment reduces appetite for speculative assets.",
-      "timeframe": "Найближчий час",
+      "action": "NEUTRAL",
+      "confidence": 0.65,
+      "reason": "Криптовалюти залишаються волатильними; без чіткої макро підтримки краще утримуватись.",
+      "timeframe": "1-3 дні",
       "risk_level": "high",
-      "id": "BTC_20261230184732",
-      "generated_at": "2026-12-30T20:47:32.732297+02:00"
+      "id": "BTC_20261231213948",
+      "generated_at": "2026-12-31T23:39:48.220592+02:00"
     }
   ],
   "market_overview": {
-    "overall_sentiment": "НЕЙТРАЛЬНИЙ",
+    "overall_sentiment": "НЕГАТИВНИЙ",
     "positive_news_count": 0,
-    "negative_news_count": 0,
-    "total_news_analyzed": 5,
+    "negative_news_count": 1,
+    "total_news_analyzed": 7,
     "top_currency": "USD",
-    "worst_currency": "GOLD",
+    "worst_currency": "UAH",
     "market_status": {
       "forex": {
         "status": "OPEN",
@@ -84,8 +84,8 @@
         "next_change": "09:00"
       },
       "us_stocks": {
-        "status": "OPEN",
-        "next_change": "23:00"
+        "status": "CLOSED",
+        "next_change": "16:30"
       },
       "ukrainian_stocks": {
         "status": "CLOSED",
@@ -93,13 +93,13 @@
       },
       "overall": "ACTIVE"
     },
-    "last_economic_update": "2026-12-30T20:47:30.493644+02:00",
-    "analysis_time": "20:47"
+    "last_economic_update": "2026-12-31T23:39:45.662722+02:00",
+    "analysis_time": "23:39"
   },
   "timezone": "Europe/Kiev (UTC+2)",
-  "analysis_id": "analysis_20261230184732",
+  "analysis_id": "analysis_20261231213948",
   "total_recommendations": 6,
-  "news_count": 5,
+  "news_count": 7,
   "language": "uk",
-  "next_analysis": "2026-12-31T08:00:00+02:00"
+  "next_analysis": "2027-01-01T08:00:00+02:00"
 }
