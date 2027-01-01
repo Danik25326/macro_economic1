@@ -1,75 +1,65 @@
 {
-  "last_update": "2026-12-31T23:39:48.220759+02:00",
-  "last_update_display": "2026-12-31 23:39:48",
+  "last_update": "2027-01-01T18:31:51.735574+02:00",
+  "last_update_display": "2027-01-01 18:31:51",
   "recommendations": [
     {
-      "asset": "UAH",
-      "action": "STRONG_BUY",
-      "confidence": 0.85,
-      "reason": "Нові митні та податкові закони можуть підвищити внутрішню довіру до гривні, а активний ринок підтримує її.",
-      "timeframe": "тиждень",
-      "risk_level": "low",
-      "id": "UAH_20261231213948",
-      "generated_at": "2026-12-31T23:39:48.220598+02:00"
-    },
-    {
       "asset": "USD",
-      "action": "BUY",
-      "confidence": 0.82,
-      "reason": "Слабкість канадських акцій та підвищений попит на безпечні активи під час енергетичної нестабільності в Україні підтримують долар.",
+      "action": "STRONG_BUY",
+      "confidence": 0.84,
+      "reason": "Євросоюз заборонив імпорт російського СПГ, що підвищує глобальну енергетичну нестабільність і підсилює попит на долар як безпечну валюту.",
       "timeframe": "Найближчий час",
       "risk_level": "low",
-      "id": "USD_20261231213948",
-      "generated_at": "2026-12-31T23:39:48.220541+02:00"
+      "id": "USD_20270101163151",
+      "generated_at": "2027-01-01T18:31:51.735390+02:00"
     },
     {
       "asset": "GOLD",
       "action": "BUY",
-      "confidence": 0.8,
-      "reason": "Очікувані відключення електроенергії та нестабільність валют підвищують попит на золото як захист від інфляції.",
-      "timeframe": "тиждень",
-      "risk_level": "medium",
-      "id": "GOLD_20261231213948",
-      "generated_at": "2026-12-31T23:39:48.220579+02:00"
-    },
-    {
-      "asset": "JPY",
-      "action": "BUY",
       "confidence": 0.78,
-      "reason": "Геополітична напруга після звільнення Залужного та прогнозованих відключень підвищує привабливість ієни як захисного активу.",
+      "reason": "Зростання енергетичних цін і геополітична напруга підвищують інтерес до золота як захисного активу.",
       "timeframe": "1-3 дні",
       "risk_level": "low",
-      "id": "JPY_20261231213948",
-      "generated_at": "2026-12-31T23:39:48.220570+02:00"
+      "id": "GOLD_20270101163151",
+      "generated_at": "2027-01-01T18:31:51.735420+02:00"
+    },
+    {
+      "asset": "UAH",
+      "action": "BUY",
+      "confidence": 0.71,
+      "reason": "НБУ повідомив про рекордні ділові очікування українських компаній, що підтримує довіру до національної валюти.",
+      "timeframe": "тиждень",
+      "risk_level": "medium",
+      "id": "UAH_20270101163151",
+      "generated_at": "2027-01-01T18:31:51.735428+02:00"
     },
     {
       "asset": "EUR",
-      "action": "NEUTRAL",
-      "confidence": 0.7,
-      "reason": "Курс є стабільним, але відсутність позитивних драйверів та ризики в Європі утримують його на рівні.",
-      "timeframe": "Найближчий час",
+      "action": "AVOID",
+      "confidence": 0.68,
+      "reason": "Енергетична криза в ЄС і підвищення цін на імпортне паливо створюють інфляційний тиск, що може послабити євро у короткостроковій перспективі.",
+      "timeframe": "1-3 дні",
       "risk_level": "medium",
-      "id": "EUR_20261231213948",
-      "generated_at": "2026-12-31T23:39:48.220586+02:00"
+      "id": "EUR_20270101163151",
+      "generated_at": "2027-01-01T18:31:51.735435+02:00"
     },
     {
       "asset": "BTC",
-      "action": "NEUTRAL",
-      "confidence": 0.65,
-      "reason": "Криптовалюти залишаються волатильними; без чіткої макро підтримки краще утримуватись.",
-      "timeframe": "1-3 дні",
+      "action": "AVOID",
+      "confidence": 0.66,
+      "reason": "Новини про аудит практик даних у Anthropic підвищують регуляторний ризик для технологічних та криптовалютних компаній, посилюючи волатильність BTC.",
+      "timeframe": "Найближчий час",
       "risk_level": "high",
-      "id": "BTC_20261231213948",
-      "generated_at": "2026-12-31T23:39:48.220592+02:00"
+      "id": "BTC_20270101163151",
+      "generated_at": "2027-01-01T18:31:51.735440+02:00"
     }
   ],
   "market_overview": {
-    "overall_sentiment": "НЕГАТИВНИЙ",
-    "positive_news_count": 0,
-    "negative_news_count": 1,
-    "total_news_analyzed": 7,
-    "top_currency": "USD",
-    "worst_currency": "UAH",
+    "overall_sentiment": "ПОЗИТИВНИЙ",
+    "positive_news_count": 2,
+    "negative_news_count": 0,
+    "total_news_analyzed": 5,
+    "top_currency": "UAH",
+    "worst_currency": "GOLD",
     "market_status": {
       "forex": {
         "status": "OPEN",
@@ -84,8 +74,8 @@
         "next_change": "09:00"
       },
       "us_stocks": {
-        "status": "CLOSED",
-        "next_change": "16:30"
+        "status": "OPEN",
+        "next_change": "23:00"
       },
       "ukrainian_stocks": {
         "status": "CLOSED",
@@ -93,13 +83,13 @@
       },
       "overall": "ACTIVE"
     },
-    "last_economic_update": "2026-12-31T23:39:45.662722+02:00",
-    "analysis_time": "23:39"
+    "last_economic_update": "2027-01-01T18:31:49.388725+02:00",
+    "analysis_time": "18:31"
   },
   "timezone": "Europe/Kiev (UTC+2)",
-  "analysis_id": "analysis_20261231213948",
-  "total_recommendations": 6,
-  "news_count": 7,
+  "analysis_id": "analysis_20270101163151",
+  "total_recommendations": 5,
+  "news_count": 5,
   "language": "uk",
-  "next_analysis": "2027-01-01T08:00:00+02:00"
+  "next_analysis": "2027-01-01T20:00:00+02:00"
 }
